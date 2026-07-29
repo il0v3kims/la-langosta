@@ -1,0 +1,20 @@
+.reservaciones img {
+width: 400px;
+height: auto;
+border-radius: 15px;
+margin-bottom: 10px;
+}
+.reservaciones {
+	width: 600px;
+	margin-top: auto;
+	margin-top: 30px;
+	line-height: 25px;
+}
+.reservaciones h4{
+	font-size: 20px;
+	color:red;
+}
+.reservaciones h1{
+	font-size: 20px;
+	color: black;
+}
